@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" font-family="Segoe UI,Inter,-apple-system,Roboto,Helvetica,Arial,sans-serif">
-<title>Santiago Mazo Orozco: software para un campus y para un asadero, Manizales</title>
+<title>Santiago Mazo Orozco: desarrollo web y móvil para el campus, Manizales</title>
 <defs>
 <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#25103a"/><stop offset=".45" stop-color="#6b2354"/><stop offset=".72" stop-color="#d9535a"/><stop offset=".9" stop-color="#ffb26b"/></linearGradient>
 <radialGradient id="g"><stop offset="0" stop-color="#ffe0a3" stop-opacity=".95"/><stop offset="1" stop-color="#ff9a5c" stop-opacity="0"/></radialGradient>
@@ -201,5 +201,5 @@
 <path d="M747 192H758" stroke="#ffe3d1" stroke-opacity=".7" stroke-width="1.300"/><text x="766" y="197" font-size="15.500" font-weight="600" fill="#fff">Sensores en vivo</text>
 <path d="M747 264H758" stroke="#ffe3d1" stroke-opacity=".7" stroke-width="1.300"/><text x="766" y="269" font-size="15.500" font-weight="600" fill="#fff">Rutas interiores</text>
 <text x="44" y="104" font-size="60" font-weight="800" fill="#fff" letter-spacing="-1.500">Santiago</text><text x="44" y="162" font-size="60" font-weight="800" fill="#fff" letter-spacing="-1.500">Mazo Orozco</text>
-<text x="46" y="202" font-size="21" font-weight="500" fill="#ffe3d1">Software para un campus y un asadero</text>
+<text x="46" y="202" font-size="21" font-weight="500" fill="#ffe3d1">Desarrollo web y móvil para el campus</text>
 </g></svg>
