@@ -36,6 +36,16 @@ La app de Android de GeMa. Guía a pie o en vehículo hasta el edificio y, ya ad
 - **Despliegues:** scripts propios que actualizan la aplicación, migran la base de datos y verifican que responda.
 - **Operación:** colas, tareas programadas, respaldos y revisión de registros.
 
+## Calidad del código
+
+`Pest` `Larastan` `ESLint` `GitHub Actions`
+
+En GeMa, cada cambio pasa por revisiones automáticas:
+
+- **Pruebas:** más de 300 archivos de pruebas en Pest y un recorrido de la aplicación en un navegador real.
+- **Análisis:** revisión estática de PHP, tipos de TypeScript y estilo del código.
+- **Seguridad:** auditoría de dependencias en cada cambio y una vez por semana.
+
 ## Con qué trabajo
 
 <img src="https://skillicons.dev/icons?i=laravel,php,vue,ts,js,tailwind,vite,threejs,flutter,dart,firebase,python,mysql,redis,docker,git&perline=8" alt="Laravel, PHP, Vue, TypeScript, JavaScript, Tailwind, Vite, Three.js, Flutter, Dart, Firebase, Python, MySQL, Redis, Docker y Git"/>
@@ -55,6 +65,7 @@ I'm Santiago, a software developer in Manizales, Colombia.
 - **GeMa:** a web platform for the buildings, bookings and maintenance of Universidad Nacional de Colombia in Manizales, with 3D models, live sensors and indoor navigation. Built with <a href="https://github.com/Therealdavi836">Juan David Fajardo</a>.
 - **GeMa Móvil:** its Android app, made with Flutter. It guides people to the door of their classroom, step by step and with voice.
 - **Deployment and operations:** working on Unix servers over SSH, scripted deployments, queues, scheduled jobs and backups.
+- **Code quality:** in GeMa, every change runs 300+ test files, a browser walkthrough, static analysis and dependency audits.
 - **La Macenia:** an order management system for restaurants, with real-time kitchen updates, checkout and daily sales.
 
 </details>
