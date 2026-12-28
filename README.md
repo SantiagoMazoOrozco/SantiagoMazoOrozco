@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Santiago Mazo Orozco. Desarrollo web y móvil para el campus. Atardecer en Manizales con un edificio de tres pisos abierto: sensores, reservas y una ruta interior animada."/>
+<img src="assets/portada.svg" width="100%" alt="Santiago Mazo Orozco. Desarrollo web y móvil para el campus. Atardecer en Manizales con un edificio de tres pisos abierto: sensores, reservas y una ruta interior animada."/>
 
 Soy Santiago, desarrollador de software en Manizales, Colombia. Trabajo en la transformación digital de los espacios físicos de la **Universidad Nacional de Colombia, Sede Manizales**, con dos productos que se complementan:
 
