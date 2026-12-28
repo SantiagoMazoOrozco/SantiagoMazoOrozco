@@ -5,6 +5,8 @@ Soy Santiago, desarrollador de software en Manizales, Colombia. Trabajo en la tr
 - **GeMa**, la plataforma web que reúne edificios, reservas, mantenimiento y sensores.
 - **GeMa Móvil**, la aplicación de Android que lleva esos servicios al celular y guía a las personas dentro del campus.
 
+Me encargo del ciclo completo: desarrollo, despliegue y administración del servidor.
+
 ## GeMa: un campus completo en el navegador
 
 `Laravel` `Vue` `TypeScript` `Three.js` `MapLibre` `MQTT` `Python`
@@ -26,6 +28,14 @@ La app de Android de GeMa. Guía a pie o en vehículo hasta el edificio y, ya ad
 
 <sub>Código privado.</sub>
 
+## Administración de servidores
+
+`SSH` `FreeBSD` `Apache` `Supervisor` `Cron` `Shell`
+
+- **Acceso remoto:** administración de servidores Unix por SSH, con usuarios y permisos.
+- **Despliegues:** scripts propios que actualizan la aplicación, migran la base de datos y verifican que responda.
+- **Operación:** colas, tareas programadas, respaldos y revisión de registros.
+
 ## Con qué trabajo
 
 <img src="https://skillicons.dev/icons?i=laravel,php,vue,ts,js,tailwind,vite,threejs,flutter,dart,firebase,python,mysql,redis,docker,git&perline=8" alt="Laravel, PHP, Vue, TypeScript, JavaScript, Tailwind, Vite, Three.js, Flutter, Dart, Firebase, Python, MySQL, Redis, Docker y Git"/>
@@ -44,6 +54,7 @@ I'm Santiago, a software developer in Manizales, Colombia.
 
 - **GeMa:** a web platform for the buildings, bookings and maintenance of Universidad Nacional de Colombia in Manizales, with 3D models, live sensors and indoor navigation. Built with <a href="https://github.com/Therealdavi836">Juan David Fajardo</a>.
 - **GeMa Móvil:** its Android app, made with Flutter. It guides people to the door of their classroom, step by step and with voice.
+- **Server administration:** Unix servers over SSH, scripted deployments, queues, scheduled jobs and backups.
 - **La Macenia:** an order management system for restaurants, with real-time kitchen updates, checkout and daily sales.
 
 </details>
